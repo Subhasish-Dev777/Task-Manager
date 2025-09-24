@@ -1,0 +1,95 @@
+
+body {
+    font-family: sans-serif;
+    background-color: #ddacac;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    text-align: center;
+    color: #372c3d;
+    margin-bottom: 20px;
+}
+
+.input-section {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+#task-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #0c0909;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+#add-task-btn {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+#task-list {
+    list-style: none;
+    padding: 0;
+}
+
+#task-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f9f9f9;
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+}
+
+#task-list li.completed {
+    text-decoration: line-through;
+    color: #62743b;
+}
+
+.task-actions button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #dc3545; /* Delete button color */
+    margin-left: 10px;
+}
+
+.progress-tracker {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.progress-bar-container {
+    width: 100%;
+    background-color: #183b58;
+    border-radius: 5px;
+    height: 10px;
+    margin-top: 10px;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%; /* Will be updated by JavaScript */
+    background-color: #28a745;
+    border-radius: 5px;
+    transition: width 0.3s ease-in-out;
+}

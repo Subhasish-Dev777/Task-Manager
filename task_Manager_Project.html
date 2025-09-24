@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"/>
+    <title>Task Manager with progress tracker</title>
+</head>
+<body>
+    <div class="container">
+        <h1><u>Task Manager</u></h1>
+        <div class="input-section">
+            <input type="text" id="task-input" placeholder="Add a new task...">
+            <button id="add-task-btn">Add Task</button>
+        </div>
+         <div class="progress-tracker">
+             <div class="progress-bar-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <p>Progress: <span id="completed-tasks-count">0</span> / <span id="total-tasks-count">0</span> tasks completed</p>
+        </div>
+        <ul id="task-list">
+            <!-- Tasks will be added here by JavaScript -->
+        </ul>
+    </div>
+    <script src="my_JavaScript.js"></script>
+</body>
+</html>
